@@ -1,0 +1,9 @@
+Pictures used for walls, ground and sky. All CC0 1.0 (public domain), downloaded 2026-12-28 from the makers' own sites and made smaller.
+yellow.jpg   Bricks105        https://ambientcg.com/a/Bricks105
+red.jpg      Bricks101        https://ambientcg.com/a/Bricks101
+stone.jpg    Bricks093        https://ambientcg.com/a/Bricks093
+paving.jpg   PavingStones136  https://ambientcg.com/a/PavingStones136
+slate.jpg    RoofingTiles003  https://ambientcg.com/a/RoofingTiles003
+asphalt.jpg  Asphalt031       https://ambientcg.com/a/Asphalt031
+sky.jpg      Kloofendal 48d Partly Cloudy (Pure Sky)  https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Licence pages read: https://docs.ambientcg.com/license/  https://polyhaven.com/license
