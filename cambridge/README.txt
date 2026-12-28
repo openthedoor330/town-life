@@ -5,5 +5,5 @@ Taken 2026-12-28. street.json is an adapted version (converted to metres, simpli
 Heights and roofs: © Environment Agency copyright and/or database right 2022. All rights reserved. LIDAR Composite DSM and DTM 1m, Open Government Licence v3.0:
 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 Ground heights by the river come from the same radar data, smoothed; the bridge ramps and the width of the grass bank are estimates.
-175 of the 488 trees are not in any survey: they were added along the riverside paths and the western edge.
+206 of the 562 trees are not in any survey: they were added along the riverside paths and the western edge.
 Buildings whose height is still a guess (position in the list): 118 129 134 164 169 260 261 304 305 364 460 461 462
