@@ -1,7 +1,7 @@
 {
-  "name": "A small town life · 小镇过日子",
-  "short_name": "小镇过日子",
-  "start_url": "../",
+  "name": "A life in Cambridge · 在剑桥过日子",
+  "short_name": "Cambridge",
+  "start_url": "../cambridge/",
   "scope": "../",
   "id": "../",
   "display": "standalone",
