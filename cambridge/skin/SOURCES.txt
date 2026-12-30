@@ -8,3 +8,4 @@ asphalt.jpg  Asphalt031       https://ambientcg.com/a/Asphalt031
 sky.jpg      Kloofendal 48d Partly Cloudy (Pure Sky)  https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 Licence pages read: https://docs.ambientcg.com/license/  https://polyhaven.com/license
 The hd/ folder holds larger copies of the same three brick and stone pictures with their relief maps (-c colour, -n relief). Windows and doors in parts/ were modelled for this game in Blender.
+air.bin      the light of the same sky (Kloofendal 48d Partly Cloudy, Pure Sky), made smaller with cambridge/tools/air.mjs; same page and licence as sky.jpg
